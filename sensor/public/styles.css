@@ -1,0 +1,111 @@
+/* ======== ESTILO GERAL ======== */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #dce4f7, #f4f7f6);
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* ======== CONTAINER PRINCIPAL ======== */
+.dashboard-container {
+  width: 100%;
+  max-width: 1300px;
+  margin: 30px auto;
+  padding: 30px;
+  background: rgba(255, 255, 255, 0.6);
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  backdrop-filter: blur(10px);
+  flex: 1;
+}
+
+/* ======== CABEÇALHO ======== */
+header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+header h1 {
+  color: #333;
+  font-weight: 600;
+  font-size: 1.8rem;
+  letter-spacing: 1px;
+}
+
+/* ======== GRÁFICOS ======== */
+.charts-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  align-items: center;
+}
+
+.chart-container {
+  width: 95%;
+  max-width: 1100px;
+  height: 260px; /* formato retangular */
+  background: rgba(255, 255, 255, 0.85);
+  border-radius: 18px;
+  padding: 25px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.chart-container:hover {
+  transform: scale(1.02);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.chart-container h3 {
+  text-align: center;
+  color: #333;
+  font-weight: 500;
+  margin-bottom: 15px;
+}
+
+canvas {
+  width: 100% !important;
+  height: 180px !important; /* mais retangular */
+}
+
+/* ======== RODAPÉ ======== */
+footer {
+  text-align: center;
+  padding: 20px 10px;
+  color: #666;
+  font-size: 0.9rem;
+  margin-top: auto;
+  background: rgba(255, 255, 255, 0.4);
+  width: 100%;
+  box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.05);
+  border-top: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+/* ======== RESPONSIVIDADE ======== */
+@media (max-width: 900px) {
+  .chart-container {
+    width: 90%;
+    height: 240px;
+    padding: 20px;
+  }
+
+  canvas {
+    height: 160px !important;
+  }
+
+  header h1 {
+    font-size: 1.4rem;
+  }
+
+  footer {
+    font-size: 0.8rem;
+    padding: 15px 8px;
+  }
+}
